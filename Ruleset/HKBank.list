@@ -46,6 +46,7 @@ DOMAIN-SUFFIX,zimperium.com
 # ---------- Fusion Bank 富融银行 ----------
 DOMAIN-SUFFIX,fusionbank.com
 # 腾讯云香港推送 TPNS
+
 DOMAIN-SUFFIX,tpns.hk.tencent.com
 
 # ---------- AlipayHK / Ant Bank HK ----------
@@ -66,3 +67,11 @@ DOMAIN-SUFFIX,zaticdn.com
 
 # ---------- SDK ----------
 DOMAIN-SUFFIX,appcenter.ms
+
+# > WeLab / Longbridge
+DOMAIN-SUFFIX,welab.bank
+DOMAIN-SUFFIX,welabbank.com
+DOMAIN-SUFFIX,longbridgeapp.com
+DOMAIN-SUFFIX,lbkrs.com
+# > Longport
+DOMAIN-SUFFIX,longportapp.com
